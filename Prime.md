@@ -6,3 +6,9 @@ One of the methods
 Here is the short proof: Let x be less than y then
 (2<sup>x</sup>+1) (2<sup>y</sup>+1) = 2<sup>x+y</sup>+2<sup>y</sup>+2<sup>x</sup>+1
 When this is right shifted y times we have 2<sup>x</sup>+2<sup>0</sup>=2<sup>x</sup>+1
+
+2. When the number matches /1+0*1+/. This is true when 2<sup>x</sup>-1 is multiplied with 2<sup>y</sup>+1 where they are primes. Here right shift until there are no zeros and the least significant bit is 1;
+
+Here is the short proof: Let x be less than y then
+(2<sup>x</sup>-1) (2<sup>y</sup>+1) = 2<sup>x+y</sup>-2<sup>y</sup>+2<sup>x</sup>-1
+When this is right shifted y times we have 2<sup>x</sup>-2<sup>0</sup>=2<sup>x</sup>-1
