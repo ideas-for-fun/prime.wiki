@@ -1,4 +1,8 @@
 Discuss generic methods that can be applied to a class of prime factorization.
 
 One of the methods
-1. Count the number of ones; when it is four; right shift until you get two; that is a prime factor. This applies to all product of 2<sup>x</sup>+1 with 2<sup>y</sup>+1 primes where x is not equal to y
+1. Count the number of ones; when it is four; right shift until you get two ones and the least significant bit is 1; that is a prime factor. This applies to all product of 2<sup>x</sup>+1 with 2<sup>y</sup>+1 primes where x is not equal to y
+
+Here is the short proof: Let x be less than y then
+(2<sup>x</sup>+1) (2<sup>y</sup>+1) = 2<sup>x+y</sup>+2<sup>y</sup>+2<sup>x</sup>+1
+When this is right shifted y times we have 2<sup>x</sup>+2<sup>0</sup>=2<sup>x</sup>+1
