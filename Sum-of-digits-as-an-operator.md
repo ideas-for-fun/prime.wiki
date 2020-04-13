@@ -30,6 +30,8 @@ a sod n * 1 sod n = a sod n
 Addition by one preserves transition relationship.
 (a+1) sod n moves one step on the right hand side in number line. Transitions are similar to modulo operation without a zero. It starts with 1 sod n starts with 1 and transitions to 2, 3 and so on until it reaches n-1. At this point, it comes back to 1.
 
+![Diagram](https://github.com/ideas-for-fun/prime/raw/master/sod.pdf)
+
 1 sod 10 = 1, 2 sod 10 = 2 and so on. 9 sod 10 = 9 and 10 sod 10 is 1, 19 sod 10 is 1 and 20 sod 10 is 2. There is a mathematical proof behind this.
 
 a. Induction Proof: 
