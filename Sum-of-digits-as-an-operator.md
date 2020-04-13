@@ -1,5 +1,6 @@
 Integrity checks in network systems often use sum of all digits.
 
+# sod Definition:
 a sod n where both a and n are natural numbers is defined as the operation that represents recursive sum of all digits in number a until it is in the open range (0,n) that excludes both limits 0 and n from the results. For 12345 sod 10 = 15 sod 10 = 6. This is the recursive sum.
 
 Similar to modulo operation this has some nice properties, such as 
@@ -25,7 +26,8 @@ a sod n * 1 sod n = a sod n
 1 sod n is the identity
 
 ---------------
-1. *Add by 1* Proof: Addition by one preserves transition relationship.
+# 1. *Add by 1* Proof: 
+Addition by one preserves transition relationship.
 (a+1) sod n moves one step on the right hand side in number line. Transitions are similar to modulo operation without a zero. It starts with 1 sod n starts with 1 and transitions to 2, 3 and so on until it reaches n-1. At this point, it comes back to 1.
 
 1 sod 10 = 1, 2 sod 10 = 2 and so on. 9 sod 10 = 9 and 10 sod 10 is 1, 19 sod 10 is 1 and 20 sod 10 is 2. There is a mathematical proof behind this.
@@ -51,10 +53,12 @@ Another example is 999 sod 10 and 1000 sod 10. Recursively, last digit is elimin
 
 Thus, proved. Here, proof is presented for n=10, however this can be proved for any n >1.
 
-2. *General addition* Proof : Addition by another number preserves transition relationship.
+# 2. *General addition* Proof : 
+Addition by another number preserves transition relationship.
 a sod n + b sod n = (a+b) sod n
 
 is same as a sod n + (1 sod n + 1 sod n ... + 1 sod n) b times. So, the proof for adding by one can be  iteratively applied to reach to the end transition. When the transitions move to the right on the number line and then circularly to the start. Upon traversing 'b' steps, it will reach the same destination and sod was applied before or after the addition does not alter the end result.
 
-3. *General multiplication* Proof: a sod n * b sod n = (a*b) sod n
+# 3. *General multiplication* Proof: 
+a sod n * b sod n = (a*b) sod n
 Now, this can be written as (a sod n + a sod n + ... + a sod n) b times. Using the iterative proof, this is also true.
