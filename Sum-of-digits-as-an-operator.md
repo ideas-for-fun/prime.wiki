@@ -25,24 +25,24 @@ a sod n * 1 sod n = a sod n
 1 sod n is the identity
 
 ---------------
-Proof 1: Addition by one preserves transition relationship.
+1. *Add by 1* Proof: Addition by one preserves transition relationship.
 (a+1) sod n moves one step on the right hand side in number line. Transitions are similar to modulo operation without a zero. It starts with 1 sod n starts with 1 and transitions to 2, 3 and so on until it reaches n-1. At this point, it comes back to 1.
 
 1 sod 10 = 1, 2 sod 10 = 2 and so on. 9 sod 10 = 9 and 10 sod 10 is 1, 19 sod 10 is 1 and 20 sod 10 is 2. There is a mathematical proof behind this.
 
-Induction Proof: 
+a. Induction Proof: 
 When n = 10
 Base case 1 sod 10 = 1
 
-Induction step: Assume a sod 10 = b, then (a+1) sod 10 = (b+1) sod 10
+b. Induction step: Assume a sod 10 = b, then (a+1) sod 10 = (b+1) sod 10
 
-Special case: 'a' sod 10 degenerates to 9 and 'a+1' sod 10 is 1. 9 is followed by 1 in terms of transition. This follows the transition.
+i. Special case: 'a' sod 10 degenerates to 9 and 'a+1' sod 10 is 1. 9 is followed by 1 in terms of transition. This follows the transition.
 
 Now, there are two cases, 'a' does not end with 9 and 'a' ends with 9.
-Case 1: 'a' does not end with 9
+ii. Case 1: 'a' does not end with 9
 (a+1) increases the last digit in the number 'a' by 1. Now, when sum of digits of 'a' is 'b' in the first recursive step then sum of digits in 'a+1' is 'b+1'. 
 
-Case 2: 'a' ends with 9 
+iii. Case 2: 'a' ends with 9 
 (a+1) increases the last digit in the number 'a' by 1. 
 Now, the last digit for a is 9 and (a+1) is 0. Both these digits do not impact the sod. x sod 10 + 0 sod 10 = x sod 10 = x sod 10 + 9 sod 10. This is a crucial observation. 
 Now, removing the last digit from the sod operation for 'a' and 'a+1' makes it two consecutive numbers that must now be recursively processed until they do not contain 9 and 0. For example, when considering 289 and 290 when last digits are eliminated, they become 28 sod 10 and 29 sod 10 which are consecutive and follow Case 1.
@@ -51,10 +51,10 @@ Another example is 999 sod 10 and 1000 sod 10. Recursively, last digit is elimin
 
 Thus, proved. Here, proof is presented for n=10, however this can be proved for any n >1.
 
-Proof 2: Addition by another number preserves transition relationship.
+2. *General addition* Proof : Addition by another number preserves transition relationship.
 a sod n + b sod n = (a+b) sod n
 
 is same as a sod n + (1 sod n + 1 sod n ... + 1 sod n) b times. So, the proof for adding by one can be  iteratively applied to reach to the end transition. When the transitions move to the right on the number line and then circularly to the start. Upon traversing 'b' steps, it will reach the same destination and sod was applied before or after the addition does not alter the end result.
 
-Proof 3: a sod n * b sod n = (a*b) sod n
+3. *General multiplication* Proof: a sod n * b sod n = (a*b) sod n
 Now, this can be written as (a sod n + a sod n + ... + a sod n) b times. Using the iterative proof, this is also true.
